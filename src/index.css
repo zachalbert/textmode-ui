@@ -1,0 +1,49 @@
+@import 'tailwindcss';
+
+/* Import your custom fonts */
+@font-face {
+  font-family: 'tile';
+  src: url('./assets/fonts/dungeon-mode.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'tile-invert';
+  src: url('./assets/fonts/dungeon-mode-inverted.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  @apply w-full 
+  h-full 
+  bg-black 
+  text-white
+  font-normal
+  leading-[14px]
+  text-base;
+
+  font-family: 'tile', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+    'Liberation Mono', 'Courier New', monospace;
+
+  color-scheme: light dark;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html,
+body,
+#root {
+  @apply w-full h-full;
+}
+
+.textmode {
+  font-family: 'tile', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+    'Liberation Mono', 'Courier New', monospace;
+}
